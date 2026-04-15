@@ -1,0 +1,14 @@
+/Temp/
+/MemoryCaptures/
+/Recordings/
+/Library/
+/Logs/
+/obj/
+/ScreenShot/
+/ScreenShotSmall/
+/UserSettings/
+/.vs/
+*.sln
+*.csproj
+/Assets/Unity Apple Center/
+/.vscode/

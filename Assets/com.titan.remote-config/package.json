@@ -1,0 +1,12 @@
+{
+	"name": "com.titan.remote-config",
+	"displayName": "Titan-Remote-Config",
+	"description": "Titan library ",
+	"version": "1.0.0",
+	"unity": "2022.3",
+	"license": "MIT",
+	"dependencies": {
+		"@firebase/remote-config": "13.7.0",
+		"com.unity.nuget.newtonsoft-json": "3.0.2"
+	}
+}

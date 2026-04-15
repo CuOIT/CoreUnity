@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="Titan.RemoteConfig.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Titan.RemoteConfig.Test.csproj" />
+  <Project Path="Titan.RemoteConfig.Editor.csproj" />
+  <Project Path="Titan.Firebase_Remote.csproj" />
+</Solution>

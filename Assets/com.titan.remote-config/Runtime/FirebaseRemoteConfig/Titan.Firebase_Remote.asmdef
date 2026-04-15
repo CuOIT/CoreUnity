@@ -1,0 +1,16 @@
+{
+    "name": "Titan.Firebase_Remote",
+    "rootNamespace": "",
+    "references": [
+        "GUID:86a3aff9e17bf014a903c79716192d94"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
