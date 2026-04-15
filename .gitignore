@@ -12,3 +12,6 @@
 *.csproj
 /Assets/Unity Apple Center/
 /.vscode/
+**/Firebase/Plugins/x86_64.meta
+**/Firebase/Plugins/x86_64/*
+**/Firebase/Plugins/x86_64/**
